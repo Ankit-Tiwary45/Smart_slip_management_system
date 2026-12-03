@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot Test Page</title>
+</head>
+
+<body>
+    <h1>Medical Chatbot Test</h1>
+    <p>The chatbot widget should appear in the bottom-right corner.</p>
+
+    <!-- Medical Chatbot Widget Configuration -->
+    <script>
+        window.MedicalChatbotConfig = {
+            apiUrl: 'http://localhost:5001/api/chat',
+            apiKey: 'your_chatbot_api_key_here',
+            primaryColor: '#007bff',
+            title: 'Medical Assistant',
+            welcomeMessage: 'Hello! How can I help you with your health queries today?'
+        };
+    </script>
+    <!-- Load the chatbot widget script -->
+    <script src="../frontend/public/chatbot-widget.js"></script>
+</body>
+
+</html>
